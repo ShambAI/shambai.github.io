@@ -77,6 +77,8 @@ sections:
       filters:
         folders:
           - talks
+          - outreach
+          - teaching
         featured_only: true
       count: 4
     design:

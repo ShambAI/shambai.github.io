@@ -70,9 +70,9 @@ education:
       * [Erlend Aune](https://www.ntnu.edu/employees/erlend.aune) (Associate Professor -- NTNU Trondheim)
       
       Mention: _NorwAI 2024 Best Poster Award_
-    button:
-      text: 'Read Thesis'
-      url: 'http://hdl.handle.net/11143/21647'
+    # button:
+    #   text: 'Read Thesis'
+    #   url: 'http://hdl.handle.net/11143/21647'
     # TODO: Find how to have more than one button
     # button:
     #   text: 'Read Thesis (French version)'

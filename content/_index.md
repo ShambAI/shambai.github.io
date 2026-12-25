@@ -60,6 +60,18 @@ sections:
     design:
       view: article-grid
       columns: 2
+  - block: collection
+    id: teaching
+    content:
+      title: Teaching
+      filters:
+        folders:
+          - teaching
+      count: 3
+    design:
+      view: article-grid
+      columns: 3
+      
   # - block: collection
   #   content:
   #     title: Publications
@@ -83,29 +95,7 @@ sections:
       view: article-grid
       columns: 2
 
-  - block: collection
-    id: outreach
-    content:
-      title: Outreach
-      filters:
-        folders:
-          - outreach
-      count: 4
-    design:
-      view: article-grid
-      columns: 3
-
-  - block: collection
-    id: teaching
-    content:
-      title: Teaching
-      filters:
-        folders:
-          - teaching
-      count: 4
-    design:
-      view: article-grid
-      columns: 3
+  
 
   # - block: collection
   #   id: news

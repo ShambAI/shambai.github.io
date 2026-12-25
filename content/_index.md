@@ -77,13 +77,36 @@ sections:
       filters:
         folders:
           - talks
-          - outreach
-          - teaching
         featured_only: true
       count: 4
     design:
       view: article-grid
       columns: 2
+
+  - block: collection
+    id: outreach
+    content:
+      title: Outreach
+      filters:
+        folders:
+          - outreach
+      count: 4
+    design:
+      view: article-grid
+      columns: 3
+
+  - block: collection
+    id: teaching
+    content:
+      title: Teaching
+      filters:
+        folders:
+          - teaching
+      count: 4
+    design:
+      view: article-grid
+      columns: 3
+
   # - block: collection
   #   id: news
   #   content:

@@ -67,9 +67,14 @@ sections:
       filters:
         folders:
           - teaching
-      count: 3
+        tag: Schools
+        kinds:
+          - section
     design:
       view: article-grid
+      show_read_time: false
+      show_date: false
+      show_read_more: false
       columns: 3
 
   # - block: collection

@@ -1,6 +1,6 @@
 ---
 linkTitle: TDT4305 - Big Data Arch.
-title: IT3105 - Big Data Architecture
+title: TDT4305 - Big Data Architecture
 summary: Teaching Assistant - Big Data Architecture at NTNU (Spring 2024, 2025 & 2026)
 date: 2026-01-01
 weight: 1

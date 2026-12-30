@@ -12,12 +12,12 @@ location: Naples (Italy)
 #   postcode: ''
 #   country: France
 
-summary: EMCL Best Paper Award Nomination Presentation on Paper "Learning by Shifting - Temporal View Construction for Time Series Contrastive Learning".
-abstract: EMCL Best Paper Award Nomination Presentation on Paper "Learning by Shifting - Temporal View Construction for Time Series Contrastive Learning".
+summary: ECML Best Paper Award Nomination Presentation on Paper "Learning by Shifting - Temporal View Construction for Time Series Contrastive Learning".
+abstract: ECML Best Paper Award Nomination Presentation on Paper "Learning by Shifting - Temporal View Construction for Time Series Contrastive Learning".
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
-date: '2026-07-16'
+date: '2026-09-06'
 # date_end: '2022-04-28T15:00:00Z'
 all_day: false
 
